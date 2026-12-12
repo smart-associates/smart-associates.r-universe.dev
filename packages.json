@@ -2,6 +2,7 @@
   {
     "package": "smartwire",
     "url": "https://github.com/smart-associates/smartwire",
-    "subdir": "smartwire-drivers/smartwire-r"
+    "subdir": "smartwire-drivers/smartwire-r",
+    "branch": "main"
   }
 ]
